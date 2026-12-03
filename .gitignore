@@ -1,0 +1,12 @@
+/.lake/
+/build/
+lake-manifest.json
+*.olean
+*.ilean
+*.trace
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/

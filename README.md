@@ -1,5 +1,7 @@
 # Erdős Problem #80 — Lean 4 Formalization (Fox–Loh 2012)
 
+[![Lean 4 Verification CI](https://github.com/acikgozibrahim032-hub/erdos80-fox-loh-lean4/actions/workflows/ci.yml/badge.svg)](https://github.com/acikgozibrahim032-hub/erdos80-fox-loh-lean4/actions/workflows/ci.yml)
+
 Standalone, kernel-checked Lean 4 / Mathlib formalization disproving the polynomial lower-bound conjecture of **Erdős Problem #80** (`Erdos80.erdos_80`, pinned to `google-deepmind/formal-conjectures@6a786f997e18e8f095762a2830d191b7e25e505e`).
 
 ## Highlights
@@ -10,3 +12,9 @@ Standalone, kernel-checked Lean 4 / Mathlib formalization disproving the polynom
 ## Files
 - `Erdos80.lean` — Complete standalone Lean 4 proof (`Contribution.Erdos80`).
 - `SOLUTION_FOUND.md` — Technical summary and verification log.
+
+## Reproducible Build
+
+```bash
+lake exe cache get && lake build
+```
